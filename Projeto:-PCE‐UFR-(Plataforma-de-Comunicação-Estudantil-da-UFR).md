@@ -1,5 +1,3 @@
-**Projeto: PCE-UFR (Plataforma de Comunicação Estudantil da UFR)**
-
 **Declaração do Problema:**
 
 Atualmente, a visibilidade de projetos e iniciativas estudantis nos canais institucionais da UFR é limitada. A divulgação em espaços como o site oficial da universidade, por exemplo, depende exclusivamente de solicitação por parte de docentes, o que exclui grande parte das ações promovidas por estudantes. Além disso, há uma tendência à filtragem de conteúdos, restringindo a exposição de pautas consideradas "não institucionais", o que contribui para a invisibilização de diversas práticas e mobilizações estudantis.
