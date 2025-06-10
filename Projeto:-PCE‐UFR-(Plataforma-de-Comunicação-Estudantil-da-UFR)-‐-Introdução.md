@@ -34,3 +34,11 @@ Com essa estrutura, a PCE-UFR busca fortalecer a autonomia comunicacional dos es
 3. O sistema deve ser capaz de armazenar adequadamente todos as publicações com um banco de dados adequado.
 4. Deve-se utilizar criptografia e proteção avançada de dados, evitando vazamentos.
 5. A plataforma deverá possuir sistema simples de proteção para mitigação de ataques.
+
+## **Diagrama 1 - Caso de Uso**
+
+![Diagrama1](https://media.discordapp.net/attachments/731032865151778877/1381843207901679687/image.png?ex=6848fd46&is=6847abc6&hm=31a53414dd20a16bd6214b069d5642da635acc4cc7eafe63efbc15ef8695b172&=&format=webp&quality=lossless)
+
+## **Diagrama 2 - Atividade**
+
+![Diagrama2](https://media.discordapp.net/attachments/731032865151778877/1381843366005837914/image.png?ex=6848fd6b&is=6847abeb&hm=ac35e902eb94df395bd2d008f97faa7eedc120c548be5fee7e7e3c9470cbbd14&=&format=webp&quality=lossless)
